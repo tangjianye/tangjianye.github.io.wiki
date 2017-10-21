@@ -32,7 +32,7 @@
 准备icon、市场截图、各个不同渠道名的包、市场说明、新版本说明、一句话介绍、应用关键词标签、软著权等各种资质。  
 
 各个不同应用商店所需素材如下：     
-![素材](/img/android-online-guide-01.jpg)    
+![素材](https://raw.githubusercontent.com/wiki/tangjianye/tangjianye.github.io/img/android-online-guide-01)    
 
 > 备注：vivo平台的话应用内图标要为hdpi文件夹图标需变更为192@192，xhdpi文件夹图标需变更为256@256，xxhdpi文件夹图标需变更为384@384，xxxhdpi文件夹图标需变更为512@512。
 
