@@ -40,4 +40,7 @@ dexOptions {
 }
 ```
 
+### 打开热启动
 
+- 启动AS `instant app` 功能
+- [Freeline](https://github.com/alibaba/freeline) 热启动插件
