@@ -16,5 +16,6 @@ emoji是表情符号，来自日语词汇“絵文字”。关于emoji的简单�
 - [XhsEmoticonsKeyboard](https://github.com/w446108264/XhsEmoticonsKeyboard): 一个提供了输入法键盘响应和emoji表情结合的android第三方库，和AndroidEmoji作者是同一个人。
 - [Emoji](https://github.com/vanniktech/Emoji): 一个支持apple, emojione, google, twitter的emoji表情的第三方库。代码简单明了，方便自定义emoji显示的范围，而且不同系统下emoji表情的切换非常方便。不过额外扩展图片、相册等键盘事件不方便。
 - [iOS_Emoji](https://github.com/vbonluk/iOS_Emoji): 一个emoji显示的ios库。iOS第三方库大部分都是直接使用系统emoji表情实现。
+- [angular-emoji](https://github.com/thakurinbox/angular-emoji): 一个emoji显示的html库。符合Unicode编码规范，可以替换图片。
 
 因为ios项目的emoji表情暂时没有解决自定义的问题，所以android项目采用的是`emojicon` 和 `Android-EmotionInputDetector`的整合版本，方便自定义emoji为可控范围的ios emoji表情包。并且可以定制其他键盘响应事情，例如显示图片、拍照和定位等UI显示。
