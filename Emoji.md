@@ -5,10 +5,26 @@ emoji是表情符号，来自日语词汇“絵文字”。关于emoji的简单�
 ## Unicode 标准化
 
 早期的 Emoji 是将一些特定的符号组合替换成图片，比如将:)替换成😀。这种方法很难标准化，能够表达的范围也有限。   
-2010年，Unicode 开始为 Emoji 分配码点。也就是说，**现在的 Emoji 符号就是一个文字，它会被渲染为图形**。
+2010年，Unicode 开始为 Emoji 分配码点。也就是说，**现在的 Emoji 符号就是一个文字，它会被渲染为图形**。  
+- [Emoji unicode码点](https://apps.timwhitlock.info/emoji/tables/unicode#block-2-dingbats)
 
+Native  |  Code |UTF‑8 |  UTF‑16 LE |  Surrogates
+--|---|---|---|--
+😊  |  `1F60A` | `F0 9F 98 8A` | `3D D8 0A DE`|  `D83D DE0A`
 
+- Code: 表示emoji的unicode码点
+- UTF‑8 或者 UTF‑16 LE: 表示unicode码点对应网络传输的utf编码格式
+- Surrogates: 表示在java代码或者html里面的编码显示
+
+```java
+ tvHtml.setText(Html.fromHtml("微笑emoji unicode: \uD83D\uDE0A"));
+```
+```javascript
+  <span>微笑emoji unicode: \uD83D\uDE0A</span>
+```
+  
 ## Github
+
 - [Twemoji](https://github.com/twitter/twemoji) 一个单纯的图片包，Twitter公司的emoji表情包。
 - [emojicon](https://github.com/rockerhieu/emojicon): 一个单纯的emoji显示的android库，自定义性高。
 - [Android-EmotionInputDetector](https://github.com/dss886/Android-EmotionInputDetector): 一个单纯的提供输入法键盘响应的android库，自定义性高。
