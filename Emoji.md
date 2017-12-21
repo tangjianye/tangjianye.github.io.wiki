@@ -17,10 +17,13 @@ Native  |  Code |UTF‑8 |  UTF‑16 LE |  Surrogates
 - Surrogates: 表示在java代码或者html里面的编码显示
 
 ```java
- tvHtml.setText(Html.fromHtml("微笑emoji unicode: \uD83D\uDE0A"));
+Java实现：  
+// tvHtml.setText(Html.fromHtml("微笑emoji unicode: \uD83D\uDE0A"));
+tvHtml.setText("微笑emoji unicode: \uD83D\uDE0A");
 ```
 ```javascript
-  <span>微笑emoji unicode: \uD83D\uDE0A</span>
+Wap实现：     
+<span>微笑emoji unicode: \uD83D\uDE0A</span>
 ```
   
 ## Github
