@@ -1,4 +1,4 @@
 # 移动端技能树
 
-![移动端技能树](img/移动端技术栈.png)  
+![移动端技能树](img/app-technical-tree.png)  
 
