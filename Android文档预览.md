@@ -23,7 +23,14 @@
 
 如果项目需求只要求预览内容而不要求对文档进行编辑的操作，则可以选择在线预览的方式进行处理。  
 两个在线预览office文档的地址：(浏览器都需要chrome的内核)  
-- ~~google~~：https://docs.google.com/viewer?url=（输入你的文档在服务器中的地址）
+- ~~google~~：https://docs.google.com/viewer?url=（输入你的文档在服务器中的地址）：google国内被墙，不建议使用
 - 微软：https://view.officeapps.live.com/op/view.aspx?src=(输入你的文档在服务器中的地址)
 
-> google国内被墙，不建议使用
+> 可以预览的文件资源类型
+> - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.docx
+> - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.mp3
+> - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.pdf
+> - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.pptx
+> - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.txt
+> - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.xlsx
+
