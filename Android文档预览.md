@@ -33,4 +33,6 @@
 > - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.pptx
 > - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.txt
 > - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.xlsx
+> - https://raw.githubusercontent.com/aorise-org/products/master/assets/login.png
 
+## webview直接打开（txt/png文件）
