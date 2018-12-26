@@ -30,4 +30,5 @@
 
 - [[常用命令]]
 - [[Github静态站点]]
-
+- [[Gitlab触发Jenkins构建]]
+- [[Jenkins接口触发构建]]
