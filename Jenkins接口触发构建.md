@@ -14,6 +14,10 @@
 [Jenkins API 访问规则](https://wiki.jenkins.io/display/JENKINS/Authenticating+scripted+clients) 
 ```
 http://user:apiToken@jenkins.yourcompany.com/job/your_job/build?token=TOKEN   
-``` 
-> http://aorise:11bb65eab1c3ca912d4b532b9b16cc95f6@jenkins.aorise.org/view/移动组/job/android-scm/build?token=aorise
+http://user:apiToken@jenkins.yourcompany.com/job/your_job/buildWithParameters?token=TOKEN 
+```
+如下两个方式都可以触发构建：  
+> http://aorise:11bb65eab1c3ca912d4b532b9b16cc95f6@jenkins.yourcompany.com/view/移动组/job/android-scm/build?token=aorise   
+> http://aorise:11bb65eab1c3ca912d4b532b9b16cc95f6@jenkins.yourcompany.com/job/android-scm/build?token=aorise
+
 
