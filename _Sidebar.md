@@ -29,6 +29,7 @@
 ## Others
 
 - [[常用命令]]
+- [[移动端持续构建]]
 - [[Github静态站点]]
 - [[Gitlab触发Jenkins构建]]
 - [[Jenkins接口触发构建]]
