@@ -910,11 +910,12 @@ Android 开发存在着众多版本的不同，比如 `compileSdkVersion`、`min
 ```java
 /**
  * <pre>
- *     author : Aorise
- *     e-mail : developer@aorise.org
- *     time   : 2017/03/07
- *     desc   : xxx 文件描述
- *     version: 1.0
+ *     Copyright (C), 2018-2019, 湖南优美兴科技发展集团有限公司
+ *     Author : aorise
+ *     Email  : xxx@xx
+ *     Time   : 2019/10/12 13:49
+ *     Desc   : 启动页
+ *     Version: 1.0
  * </pre>
  */
 public class WelcomeActivity {
@@ -927,11 +928,12 @@ public class WelcomeActivity {
 ```java
 /**
  * <pre>
- *     author : ${USER}
- *     e-mail : xxx@xx
- *     time   : ${YEAR}/${MONTH}/${DAY}
- *     desc   : 
- *     version: 1.0
+ *     Copyright (C), 2018-${YEAR}, xxx科技发展集团有限公司
+ *     Author : ${USER}
+ *     Email  : xxx@xx
+ *     Time   : ${DATE} ${TIME}
+ *     Desc   : ${TODO}
+ *     Version: 1.0
  * </pre>
  */
 ```
@@ -1201,7 +1203,7 @@ AS 已帮你集成了一些注释模板，我们只需要直接使用即可，�
 
 程序中使用单词缩写原则：不要用缩写，除非该缩写是约定俗成的。
 
-    
+
 ### 项目名字统计表
 
 |   项目名字CN    |  项目名字EN   |        项目包名         |
